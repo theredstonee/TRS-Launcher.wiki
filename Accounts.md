@@ -1,27 +1,33 @@
+**English** · [[Deutsch|de-Accounts]] · [[Español|es-Cuentas]]
+
 # Accounts
 
-## Anmelden
+## Signing in
 
-**Accounts → Account hinzufügen** öffnet die offizielle Microsoft-Anmeldung in deinem Browser. Nach der Anmeldung geht es im Launcher automatisch weiter.
+**Add account** (in the account menu at the top right of the title bar, or on the **Accounts** page) opens the official Microsoft sign-in in your browser. Once you've signed in, the launcher carries on by itself.
 
-- Dein Passwort gibst du **nur bei Microsoft** ein – der Launcher sieht es nie.
-- Alternativ: **Mit Code anmelden** – du gibst einen Code auf microsoft.com/link ein (praktisch, wenn der Browser-Weg nicht klappt).
+- You only ever type your password **at Microsoft**. The launcher never sees it.
+- Alternatively, use **Sign in with a code**: you enter a code at microsoft.com/link, which is handy if the browser route doesn't work.
 
-## Mehrere Accounts
+## Multiple accounts
 
-Du kannst beliebig viele Accounts hinzufügen und mit einem Klick wechseln. Der aktive Account wird beim Spielstart verwendet.
+You can add as many accounts as you like. Switch between them with one click in the account menu in the title bar; the active account is used when you start a game. **Manage accounts** opens the overview, where you can also remove accounts.
 
-## Sicherheit
+## Security
 
-- Anmeldung nur über den offiziellen OAuth-Weg von Microsoft (PKCE).
-- Tokens werden mit **Windows DPAPI** verschlüsselt gespeichert – eine kopierte `accounts.json` ist auf einem anderen PC wertlos.
-- Es gibt **keinen Offline- oder Cracked-Modus**. Du brauchst ein Konto, das Minecraft besitzt.
+- Sign-in only uses Microsoft's official OAuth flow (PKCE).
+- Tokens are stored encrypted with **Windows DPAPI**, so a copied `accounts.json` is useless on another PC.
+- There is **no offline or cracked mode**. You need an account that owns Minecraft.
 
-## Probleme
+## TRS services
 
-| Meldung | Lösung |
+After you sign in, the launcher asks once whether you'd like to use the optional TRS services ([[TRS capes|Skins-and-Capes]], [[Friends]], online status). Without your consent, nothing is sent for them. Details: [[Privacy]].
+
+## Troubleshooting
+
+| Message | Fix |
 |---|---|
-| „Zu diesem Microsoft-Konto gibt es noch kein Xbox-Profil“ | Einmal auf xbox.com anmelden und ein Profil anlegen |
-| „Dieses Konto besitzt Minecraft: Java Edition nicht“ | Mit dem Konto anmelden, mit dem das Spiel gekauft wurde |
-| „…noch kein Minecraft-Profil“ (Game Pass) | Einmal im offiziellen Launcher anmelden und einen Namen festlegen |
-| Kinderkonto | Muss von einem Erwachsenen zu einer Microsoft-Familie hinzugefügt werden |
+| "This Microsoft account doesn't have an Xbox profile yet" | Sign in once at xbox.com and create a profile |
+| "This account doesn't own Minecraft: Java Edition" | Sign in with the account the game was bought with |
+| "…no Minecraft profile yet" (Game Pass) | Sign in once in the official launcher and choose a name |
+| Child account | An adult needs to add it to a Microsoft family |

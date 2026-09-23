@@ -1,16 +1,20 @@
-# Import aus anderen Launchern
+**English** · [[Deutsch|de-Import]] · [[Español|es-Importar]]
 
-**Instanzen → Importieren** findet deine Installationen automatisch:
+# Importing from other launchers
 
-| Quelle | Wo gesucht wird |
+**Library → Import** finds your installations automatically:
+
+| Source | Where it looks |
 |---|---|
-| Offizieller Minecraft Launcher | `%APPDATA%\.minecraft` (alle Profile) |
-| Modrinth App | Datenbank der App, auch mit verlegtem Profilordner |
+| Official Minecraft Launcher | `%APPDATA%\.minecraft` (all profiles) |
+| Modrinth App | The app's database, even if you moved its profile folder |
 | CurseForge | `%USERPROFILE%\curseforge\minecraft\Instances` |
-| Prism Launcher / MultiMC | deren `instances`-Ordner |
+| Prism Launcher / MultiMC | their `instances` folder |
 
-Mit **Ordner durchsuchen …** wählst du jeden anderen Ordner – z. B. von einem anderen Client oder ein Backup. Bei solchen Ordnern stellst du Version und Modloader vor dem Import selbst ein.
+**Browse folder…** lets you pick any other folder, for example from another client or a backup. For those, you set the version and mod loader yourself before importing.
 
-## Was wird kopiert?
+You can import a modpack file (`.mrpack`) in the same dialog; see [[Mods and modpacks|Mods-and-Modpacks]].
 
-Welten, Mods, Configs, Resourcepacks, Shader, `options.txt` und die Serverliste. **Nie** kopiert werden Anmeldedaten anderer Launcher, Caches und Logs. Das Original bleibt unverändert.
+## What gets copied?
+
+Worlds, mods, configs, resource packs, shaders, `options.txt` and the server list. Sign-in data from other launchers, caches and logs are **never** copied. The original stays untouched.

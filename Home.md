@@ -1,29 +1,33 @@
+**English** · [[Deutsch|de-Home]] · [[Español|es-Home]]
+
 # TRS Launcher Wiki
 
-Willkommen! Der **TRS Launcher** ist ein schneller, moderner Minecraft-Launcher für Windows – mit eigenem In-Game-Client für mehr FPS, HUD und PvP-Funktionen.
+Welcome! **TRS Launcher** is a fast, modern Minecraft launcher for Windows, with its own in-game client for more FPS, HUD and PvP features, TRS capes, friends and a look built from redstone.
 
-> Der TRS Launcher ist kein offizielles Minecraft-Produkt und steht in keiner Verbindung zu Mojang oder Microsoft.
+> TRS Launcher is not an official Minecraft product and is not associated with Mojang or Microsoft.
 
-## Schnellstart
+## Quick start
 
-1. [[Installation]] – Installer herunterladen und ausführen
-2. [[Accounts]] – mit dem Microsoft-Konto anmelden, mit dem du Minecraft gekauft hast
-3. [[Instanzen]] – eine Instanz anlegen oder aus einem anderen Launcher [[importieren|Import]]
-4. **Spielen** drücken
+1. [[Installation]]: download and run the installer
+2. [[Accounts]]: sign in with the Microsoft account you bought Minecraft with
+3. [[Instances]]: create an instance or [[import|Import]] one from another launcher
+4. Press the redstone lamp: **Play**
 
-## Inhalt
+## Contents
 
-| Für Spieler | Für Fortgeschrittene |
+| For players | For advanced users |
 |---|---|
-| [[Installation]] | [[Einstellungen]] |
-| [[Accounts]] | [[Start-Hooks und Synchronisierung|Start-Hooks-und-Synchronisierung]] |
-| [[Instanzen]] | [[Absturz-Hilfe]] |
-| [[Mods, Modpacks und Resourcepacks|Mods-und-Modpacks]] | [[Datenschutz]] |
-| [[Import]] | [[Entwicklung]] |
-| [[TRS Client|TRS-Client]] | [[FAQ]] |
-| [[TRS-Optimierung]] | |
-| [[Server]] | |
+| [[Installation]] | [[Settings]] |
+| [[Accounts]] | [[Launch hooks and sync|Launch-Hooks-and-Sync]] |
+| [[Instances]] | [[Tasks]] |
+| [[Mods, modpacks and resource packs|Mods-and-Modpacks]] | [[Languages]] |
+| [[Import]] | [[Crash help|Crash-Help]] |
+| [[TRS Client|TRS-Client]] | [[Privacy]] |
+| [[TRS Boost|TRS-Boost]] | [[Development]] |
+| [[Servers]] | [[FAQ]] |
+| [[Skins and capes|Skins-and-Capes]] | |
+| [[Friends]] | |
 
-## Hilfe
+## Help
 
-Fehler gefunden oder eine Idee? Öffne ein [Issue](https://github.com/theredstonee/TRS-Launcher/issues).
+Found a bug or have an idea? Open an [issue](https://github.com/theredstonee/TRS-Launcher/issues).
