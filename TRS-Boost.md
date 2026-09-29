@@ -2,19 +2,6 @@
 
 # TRS Boost
 
-With **TRS Boost**, vanilla instances run on Fabric under the hood, much like Lunar or Badlion. To you it looks like normal Minecraft, only faster and with the [[TRS Client|TRS-Client]].
+> **This wiki has moved.** The TRS Launcher documentation now lives at **[trs-launcher.theredstonee.de/docs](https://trs-launcher.theredstonee.de/docs/en)** – with screenshots, search and pages in English, German and Spanish. This wiki is no longer updated.
 
-## What gets added?
-
-Sodium, Lithium, FerriteCore, EntityCulling, ImmediatelyFast, ModernFix, Dynamic FPS, More Culling, BadOptimizations, Krypton and Fabric API, each only if it exists for that version.
-
-For versions without Fabric (such as 1.8.9 or 1.12.2), Forge with the TRS Client is used instead.
-
-## Also
-
-- Tuned Java settings (G1 or ZGC depending on the Java version and memory)
-- On laptops with two graphics chips, the dedicated GPU is used
-
-## Turning it off
-
-Instance settings → **Installation** → **TRS** section → turn off "TRS Boost". The instance then starts as real vanilla without any mods.
+**→ [Read “TRS Boost” in the new docs](https://trs-launcher.theredstonee.de/docs/en/launcher/mod-loaders)**

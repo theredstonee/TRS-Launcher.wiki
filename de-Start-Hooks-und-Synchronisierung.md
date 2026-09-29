@@ -2,28 +2,6 @@
 
 # Start-Hooks und Synchronisierung
 
-Beides stellst du global unter **Einstellungen → Standard-Einstellungen** ein und kannst es pro Instanz überschreiben.
+> **Dieses Wiki ist umgezogen.** Die Doku zum TRS Launcher steht jetzt unter **[trs-launcher.theredstonee.de/docs](https://trs-launcher.theredstonee.de/docs/de)** – mit Screenshots, Suche und Seiten auf Deutsch, Englisch und Spanisch. Dieses Wiki wird nicht mehr gepflegt.
 
-## Start-Hooks
-
-Für Fortgeschrittene: Befehle, die rund um den Spielstart ausgeführt werden (über `cmd /C`).
-
-| Hook | Wann |
-|---|---|
-| Vor dem Start | Bevor Minecraft startet. Schlägt der Befehl fehl, startet das Spiel nicht. |
-| Wrapper | Wird vor die Java-Kommandozeile gesetzt (z. B. für einen Profiler) |
-| Nach dem Beenden | Wenn das Spiel geschlossen wurde |
-
-In den Befehlen stehen dir `%INST_ID%`, `%INST_NAME%`, `%INST_DIR%`, `%INST_MC_DIR%` und `%INST_JAVA%` zur Verfügung. Dazu kannst du eigene Umgebungsvariablen setzen.
-
-## Synchronisierung
-
-Teile Einstellungen zwischen allen Instanzen:
-
-- `options.txt` (Grafik, Tasten, Sound)
-- Serverliste
-- Resourcepacks
-- Befehls-Verlauf
-- Kreativ-Hotbars
-
-Pro Instanz kannst du einzelne Punkte „separat halten“.
+**→ [„Start-Hooks und Synchronisierung“ in der neuen Doku lesen](https://trs-launcher.theredstonee.de/docs/de/launcher/settings)**

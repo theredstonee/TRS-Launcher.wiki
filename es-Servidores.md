@@ -2,11 +2,6 @@
 
 # Servidores
 
-Mantén tu lista de servidores una sola vez en **Servidores** y aparecerá automáticamente en la lista multijugador de todas tus instancias.
+> **Esta wiki se ha mudado.** La documentación de TRS Launcher está ahora en **[trs-launcher.theredstonee.de/docs](https://trs-launcher.theredstonee.de/docs/es)**, con capturas, búsqueda y páginas en inglés, alemán y español. Esta wiki ya no se actualiza.
 
-- **Estado en directo**: jugadores conectados, ping, descripción e icono del servidor
-- **Unirse**: inicia la instancia elegida y se conecta directamente al servidor
-- **Aceptar automáticamente el paquete de recursos del servidor**: los rangos, iconos y sonidos del servidor se cargan sin preguntar
-- Las direcciones con registro SRV (por ejemplo, `play.example.net` sin puerto) se resuelven correctamente
-
-Si un [[amigo|es-Amigos]] está jugando en un servidor y lo comparte, puedes unirte a él con un clic desde la página **Amigos**.
+**→ [Leer «Servidores» en la nueva documentación](https://trs-launcher.theredstonee.de/docs/es/launcher/servers)**
